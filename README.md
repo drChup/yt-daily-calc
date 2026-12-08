@@ -19,6 +19,15 @@ YouTube Studio shows views for the last 48 hours, but not for a specific day suc
 
 No account, no server, no tracking: all calculation runs locally in your browser.
 
+## Roadmap: Grok features (planned)
+
+The calculator has no AI today. Next, I plan to add **opt-in** features on the Grok API, so the default stays fully local:
+
+- **Explain the numbers** – send the hourly views already on the page to Grok and get a one-line summary of the day: trend, spikes, and which hours drove them.
+- **Title and thumbnail ideas** – compare recent videos' performance and suggest titles and thumbnail text, in Korean or English.
+
+I'll test both on Korean-language channels and report what works and what doesn't.
+
 ## Install from source
 
 1. Open `chrome://extensions` and turn on **Developer mode**.
