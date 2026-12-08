@@ -1,0 +1,83 @@
+{
+  "extName": {
+    "message": "YT Daily View Calculator",
+    "description": "Extension name shown in Chrome and the Web Store."
+  },
+  "extShortName": {
+    "message": "YT-Daily-Calc",
+    "description": "Short name for places with limited space."
+  },
+  "extDescription": {
+    "message": "Add up views for any 24-hour window from the YouTube Studio 48-hour chart, and jump straight to your channel analytics.",
+    "description": "Short description, max 132 characters."
+  },
+  "actionTitle": {
+    "message": "YT Daily View Calculator"
+  },
+  "popupHeader": {
+    "message": "📊 YT Daily View Calculator"
+  },
+  "channelLabel": {
+    "message": "My channel (saved automatically)"
+  },
+  "channelPlaceholder": {
+    "message": "e.g. UCAbc12Def34Ghi56Jkl78Mn"
+  },
+  "rememberBtn": {
+    "message": "📌 Remember channel"
+  },
+  "goAnalyticsBtn": {
+    "message": "🚀 Open analytics"
+  },
+  "statusAutoSaved": {
+    "message": "💾 Channel ID saved."
+  },
+  "statusNoTab": {
+    "message": "⚠️ Couldn't access the current tab."
+  },
+  "statusExtracted": {
+    "message": "✅ Channel ID found and saved!"
+  },
+  "statusNotFound": {
+    "message": "⚠️ No channel ID (UC...) found on this page. Please enter it manually."
+  },
+  "statusExtractError": {
+    "message": "⚠️ Something went wrong while reading the channel ID."
+  },
+  "statusEnterFirst": {
+    "message": "⚠️ Enter a channel ID or click [Remember channel] first."
+  },
+  "calcCalculating": {
+    "message": "Calculating..."
+  },
+  "calcWaiting": {
+    "message": "Waiting..."
+  },
+  "calcResult": {
+    "message": "$COUNT$ views",
+    "placeholders": {
+      "count": { "content": "$1", "example": "12,345" }
+    }
+  },
+  "calcYesterday": {
+    "message": "Yesterday",
+    "description": "Text before the start-hour input."
+  },
+  "calcToToday": {
+    "message": ":00 → Today",
+    "description": "Text between the start-hour input and the end hour."
+  },
+  "calcHourSuffix": {
+    "message": ":00",
+    "description": "Text after the end hour."
+  },
+  "copyBtn": {
+    "message": "Copy"
+  },
+  "copyBtnTitle": {
+    "message": "Copy the number only (no commas)"
+  },
+  "copiedBtn": {
+    "message": "Copied!"
+  }
+}

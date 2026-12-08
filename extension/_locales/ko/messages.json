@@ -1,0 +1,80 @@
+{
+  "extName": {
+    "message": "YT 스튜디오 일일 조회수 계산기",
+    "description": "Extension name shown in Chrome and the Web Store."
+  },
+  "extShortName": {
+    "message": "일일 조회수 계산기",
+    "description": "Short name for places with limited space."
+  },
+  "extDescription": {
+    "message": "유튜브 스튜디오 48시간 차트에서 원하는 24시간 구간의 조회수를 간편하게 합산하고 채널 분석으로 바로 이동하세요!",
+    "description": "Short description, max 132 characters."
+  },
+  "actionTitle": {
+    "message": "YT 스튜디오 일일 조회수 계산기"
+  },
+  "popupHeader": {
+    "message": "📊 YT 스튜디오 일일 조회수 계산기"
+  },
+  "channelLabel": {
+    "message": "나의 채널 (자동 저장됨)"
+  },
+  "channelPlaceholder": {
+    "message": "예: UCAbc12Def34Ghi56Jkl78Mn"
+  },
+  "rememberBtn": {
+    "message": "📌 채널 기억하기"
+  },
+  "goAnalyticsBtn": {
+    "message": "🚀 분석 바로가기"
+  },
+  "statusAutoSaved": {
+    "message": "💾 입력한 채널 코드가 자동 저장되었습니다."
+  },
+  "statusNoTab": {
+    "message": "⚠️ 현재 열린 탭을 확인할 수 없습니다."
+  },
+  "statusExtracted": {
+    "message": "✅ 채널 코드가 추출되어 저장되었습니다!"
+  },
+  "statusNotFound": {
+    "message": "⚠️ 현재 페이지에서 채널 코드(UC...)를 찾지 못했습니다. 직접 입력해 주세요."
+  },
+  "statusExtractError": {
+    "message": "⚠️ 채널 추출 중 오류가 발생했습니다."
+  },
+  "statusEnterFirst": {
+    "message": "⚠️ 먼저 채널 코드를 입력하거나 [채널 기억하기]를 눌러주세요."
+  },
+  "calcCalculating": {
+    "message": "계산 중..."
+  },
+  "calcWaiting": {
+    "message": "대기 중..."
+  },
+  "calcResult": {
+    "message": "$COUNT$회",
+    "placeholders": {
+      "count": { "content": "$1", "example": "12,345" }
+    }
+  },
+  "calcYesterday": {
+    "message": "어제"
+  },
+  "calcToToday": {
+    "message": "시~오늘"
+  },
+  "calcHourSuffix": {
+    "message": "시"
+  },
+  "copyBtn": {
+    "message": "복사"
+  },
+  "copyBtnTitle": {
+    "message": "콤마 없이 숫자만 복사"
+  },
+  "copiedBtn": {
+    "message": "복사됨!"
+  }
+}

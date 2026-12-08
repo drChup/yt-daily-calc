@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 290px;
+      margin: 0;
+      padding: 16px;
+      font-family: 'Roboto', 'Noto Sans KR', -apple-system, sans-serif;
+      font-size: 13px;
+      color: #0f0f0f;
+      background: #ffffff;
+    }
+    .header {
+      font-weight: 700;
+      font-size: 15px;
+      color: #065fd4;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 8px;
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    label {
+      font-size: 12px;
+      font-weight: 600;
+      color: #555;
+    }
+    input[type="text"] {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 8px 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 12px;
+      font-family: monospace;
+      color: #0f0f0f;
+      outline: none;
+    }
+    input[type="text"]:focus {
+      border-color: #065fd4;
+      box-shadow: 0 0 0 2px rgba(6, 95, 212, 0.15);
+    }
+    .btn-row {
+      display: flex;
+       flex-direction: column;
+      gap: 8px;
+    }
+    button {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      transition: background 0.15s;
+    }
+    #remember-btn {
+      background: #f0f6ff;
+      color: #065fd4;
+      border: 1px solid #b6d4fe;
+    }
+    #remember-btn:hover {
+      background: #e0edff;
+    }
+    #go-analytics-btn {
+      background: #065fd4;
+      color: #ffffff;
+    }
+    #go-analytics-btn:hover {
+      background: #0550b5;
+    }
+    #status-msg {
+      margin-top: 10px;
+      font-size: 11px;
+      color: #666;
+      min-height: 15px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="header" data-i18n="popupHeader"></div>
+  
+  <div class="field-group">
+    <label for="channel-input" data-i18n="channelLabel"></label>
+    <input type="text" id="channel-input" data-i18n-placeholder="channelPlaceholder">
+  </div>
+
+  <div class="btn-row">
+    <button id="remember-btn" data-i18n="rememberBtn"></button>
+    <button id="go-analytics-btn" data-i18n="goAnalyticsBtn"></button>
+  </div>
+
+  <div id="status-msg"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
